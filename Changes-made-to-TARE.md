@@ -20,6 +20,24 @@ The IP addresses can be updated by changing the value of the `host:` key
 
 ![Screenshot from 2023-02-07 01-54-04](https://user-images.githubusercontent.com/15362203/217048158-b88dc053-ceb0-45f3-8644-5e403f938f88.png)
 
+To add new IP addresses, do follow the format of the previous parameters:
+*  `"number":` The "number" is to be renamed to the number continued from the previous broker number allocated in acending order
+*  `host:` the value of the host key is the IP address of the broker
+*  `port:` the value of the port is the network port number
+*  `priority:` the value of the priority set is in decending order in which the lowest number has the highest priority. This priority number determines the order of the brokers to connect to.
 
 
+The list of IP addresses of brokers can be scaled infinitely (not tested.
 
+While the bridge parameter configuration is as follows:
+
+![Screenshot from 2023-02-07 02-26-59](https://user-images.githubusercontent.com/15362203/217054748-b6243d21-75e8-4fd4-8755-5cc30eabb3b4.png)
+
+| parameter | type |
+| --- | --- |
+| factory | message transformation type, either 'mqtt_bridge.bridge:RosToMqttBridge' or 'mqtt_bridge.bridge:MqttToRosBridge' |
+| msg_type | ros message type |
+| topic_from | Input topic name of either ROS or MQTT |
+| topic_to | output topic name of either ROS or MQTT |
+
+Please refer to this table for reference if any topic parameters are needed to be changed
